@@ -1,6 +1,5 @@
 Using this MOSFET: NX7002AKVL
-Link Digikey: https://www.digikey.com/product-detail/en/nexperia-usa-inc/NX7002AKVL/NX7002AKVL-ND/7495632
-Datasheet: https://assets.nexperia.com/documents/data-sheet/NX7002AK.pdf
+Datasheet: https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
 
 Rds-on for 3.3V control: 2,8 Ohm
 Thermal resistance: 350ºC/W
