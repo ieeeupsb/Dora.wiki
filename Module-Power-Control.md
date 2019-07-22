@@ -1,7 +1,9 @@
 Using this MOSFET: NX7002AKVL
+
 Datasheet: https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
 
 Rds-on for 3.3V control: 2,8 Ohm
+
 Thermal resistance: 350ºC/W
 
 Maximum current components will consume:
