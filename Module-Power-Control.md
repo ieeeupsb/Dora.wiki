@@ -1,6 +1,6 @@
 Using this MOSFET: AO3400A
 
-Datasheet: https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
+Datasheet: http://aosmd.com/pdfs/datasheet/AO3400A.pdf
 
 Rds-on for 3.3V control: 21 mOhm
 
