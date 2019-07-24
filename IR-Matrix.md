@@ -1,0 +1,3 @@
+This robot has a square matrix of IR sensors pointing to the ground which gives the ability to detect complex patterns on the floor.
+### How it's built
+Since it's a 7 by 7 square matrix it becomes unfeasible to connect every single IR sensor to an ADC input pin, thus a multiplexer was used to alternate between each row. This means that data is read in parallel row by row by setting the multiplexer's select pins.
