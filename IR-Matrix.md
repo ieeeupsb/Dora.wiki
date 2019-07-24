@@ -13,4 +13,5 @@ The circuit was designed so that each IR LED would have a current of 20mA throug
 * ...
 ### Timings
 After sending the correct SEL value the multiplexers take 720ns to completely switch. So before reading each row there should be an appropriate waiting time. To that time it should be added that of the MCU ADC. For each of the 7 values read the ADC takes at most 417ns. This adds up to a total of 3,64 microseconds necessary to read each row. This means that it takes 25,5 microseconds to read all values from the IR matrix.
+
 It should be mentioned that the power control transistor takes 3ns to commute and the LEDs take 20 microseconds to turn on (or off). So if the matrix is turned off and on for each time the matrix values are read, then the time it takes to read all values drastically increases to 44,7 microseconds (this value took into consideration that the first selection could be done in parallel with the commutation of the transistor).
