@@ -21,4 +21,4 @@ The matrix is connected to the following MCU pins:
 
 * ADC1 Channels 3,4,7,8,9,14 and 15
 * IR Row/Column Selection -> PB2
-* IE Enable -> PE7
+* IR Enable -> PE7
